@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-18T21:59:21",
+  "results": {
+    "demos_gutenberg": {
+      "count": 157,
+      "stats": {
+        "pkg_ok": 157,
+        "pkg_skip": 0,
+        "pkg_err": 0,
+        "img_ok": 0,
+        "img_skip": 157,
+        "img_err": 0
+      }
+    }
+  },
+  "errors": []
+}
